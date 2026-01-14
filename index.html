@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="pt-BR" class="h-full">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guia de Alavancagem Digital</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-color: #faf9f7;
+      --surface-color: #ffffff;
+      --text-color: #1a1a1a;
+      --accent-color: #2d2d2d;
+    }
+
+    body { 
+      box-sizing: border-box; 
+      background-color: var(--bg-color);
+      color: var(--text-color);
+    }
+    
+    .font-serif { font-family: 'Libre Baskerville', serif; }
+    .font-sans { font-family: 'Inter', sans-serif; }
+    
+    .section-card {
+      background-color: var(--surface-color);
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      border-left: 4px solid var(--accent-color);
+    }
+    
+    .section-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px -10px rgba(0,0,0,0.08);
+    }
+
+    .section-number {
+      background-color: var(--accent-color);
+      color: var(--surface-color);
+      transition: all 0.3s ease;
+    }
+
+    .accent-line { 
+      background-color: var(--accent-color);
+      transition: width 0.4s ease; 
+      width: 3rem;
+    }
+    
+    .section-card:hover .accent-line { 
+      width: 100%; 
+      max-width: 120px;
+    }
+
+    @media (max-width: 768px) {
+      .section-card:hover { transform: none; }
+    }
+  </style>
+</head>
+<body class="font-sans antialiased">
+
+  <div id="app-wrapper" class="w-full">
+    <header class="w-full py-16 md:py-24 px-6">
+      <div class="max-w-4xl mx-auto text-center">
+        <h1 class="font-serif text-3xl md:text-5xl lg:text-6xl font-bold mb-6 leading-tight">
+          COMO CONSTRUIR UM PERFIL COM IDENTIDADE DEFINIDA, CLAREZA E DIREÇÃO.
+        </h1>
+        <div class="w-20 h-1 bg-[#2d2d2d] mx-auto mb-8"></div>
+        <p class="text-lg md:text-2xl font-light leading-relaxed max-w-3xl mx-auto opacity-90">
+          No digital, visibilidade sem identidade não constrói autoridade. <br class="hidden md:block"> Constrói ruído.
+        </p>
+        <p class="mt-8 text-base md:text-lg leading-relaxed max-w-2xl mx-auto">
+          Este guia foi criado para quem deseja <strong class="italic">sair do amadorismo</strong> e estruturar sua presença com <strong class="italic">clareza estratégica</strong>.
+        </p>
+      </div>
+    </header>
+
+    <main class="max-w-5xl mx-auto px-6 space-y-10 pb-20">
+      
+      <article class="section-card p-8 md:p-10 rounded-xl shadow-sm">
+        <div class="flex flex-col md:flex-row items-center md:items-start gap-6 md:gap-10">
+          <div class="section-number flex-shrink-0 w-14 h-14 md:w-16 md:h-16 rounded-full flex items-center justify-center text-xl md:text-2xl font-bold">01</div>
+          <div class="flex-1 text-center md:text-left">
+            <h2 class="font-serif text-2xl md:text-3xl font-bold mb-4 uppercase tracking-tight">O erro que mantém perfis estagnados</h2>
+            <div class="accent-line h-1 mb-6 mx-auto md:mx-0"></div>
+            <p class="text-lg mb-4">A maioria dos perfis não cresce porque posta sem intenção ou fala com todo mundo. O problema não é falta de conteúdo, é falta de <strong class="italic">posicionamento</strong>.</p>
+            <p class="text-lg font-medium italic mt-4">Clareza vem antes de frequência.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="section-card p-8 md:p-10 rounded-xl shadow-sm">
+        <div class="flex flex-col md:flex-row items-center md:items-start gap-6 md:gap-10">
+          <div class="section-number flex-shrink-0 w-14 h-14 md:w-16 md:h-16 rounded-full flex items-center justify-center text-xl md:text-2xl font-bold">02</div>
+          <div class="flex-1 text-center md:text-left">
+            <h2 class="font-serif text-2xl md:text-3xl font-bold mb-4 uppercase tracking-tight">Identidade: A base de tudo</h2>
+            <div class="accent-line h-1 mb-6 mx-auto md:mx-0"></div>
+            <div class="grid md:grid-cols-3 gap-6 text-left mt-4">
+              <div>
+                <h3 class="font-bold border-b border-gray-100 mb-2 pb-1">Quem é você no mercado digital?</h3>
+                <p class="text-sm">Qual papel você ocupa e qual transformação você sustenta?</p>
+              </div>
+              <div>
+                <h3 class="font-bold border-b border-gray-100 mb-2 pb-1">Quem você ajuda?</h3>
+                <p class="text-sm">Foque em um público específico com dores claras.</p>
+              </div>
+              <div>
+                <h3 class="font-bold border-b border-gray-100 mb-2 pb-1">O que resolve?</h3>
+                <p class="text-sm">Resolva um problema central, não assuntos soltos.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="section-card p-8 md:p-10 rounded-xl shadow-sm">
+        <div class="flex flex-col md:flex-row items-center md:items-start gap-6 md:gap-10">
+          <div class="section-number flex-shrink-0 w-14 h-14 md:w-16 md:h-16 rounded-full flex items-center justify-center text-xl md:text-2xl font-bold">03</div>
+          <div class="flex-1 text-center md:text-left">
+            <h2 class="font-serif text-2xl md:text-3xl font-bold mb-4 uppercase tracking-tight">Posicionamento: Como você é percebido</h2>
+            <div class="accent-line h-1 mb-6 mx-auto md:mx-0"></div>
+            <p class="text-lg mb-4 leading-relaxed">Posicionamento é o que o outro entende. Pergunte-se: Pelo que eu quero ser lembrado? Qual conversa eu lidero?</p>
+            <p class="text-lg font-medium italic">Quem tenta agradar todos, não lidera ninguém.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="section-card p-8 md:p-10 rounded-xl shadow-sm">
+        <div class="flex flex-col md:flex-row items-center md:items-start gap-6 md:gap-10">
+          <div class="section-number flex-shrink-0 w-14 h-14 md:w-16 md:h-16 rounded-full flex items-center justify-center text-xl md:text-2xl font-bold">04</div>
+          <div class="flex-1 text-center md:text-left">
+            <h2 class="font-serif text-2xl md:text-3xl font-bold mb-4 uppercase tracking-tight">Clareza: O que retém audiência</h2>
+            <div class="accent-line h-1 mb-6 mx-auto md:mx-0"></div>
+            <ul class="text-left space-y-2 inline-block">
+              <li>• Sua bio explica o que você faz?</li>
+              <li>• Seu conteúdo tem linha lógica?</li>
+              <li>• Sua mensagem é consistente?</li>
+            </ul>
+            <p class="text-lg font-medium italic mt-4">Se a pessoa precisa pensar demais para entender, ela não fica.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="section-card p-8 md:p-10 rounded-xl shadow-sm">
+        <div class="flex flex-col md:flex-row items-center md:items-start gap-6 md:gap-10">
+          <div class="section-number flex-shrink-0 w-14 h-14 md:w-16 md:h-16 rounded-full flex items-center justify-center text-xl md:text-2xl font-bold">05</div>
+          <div class="flex-1 text-center md:text-left">
+            <h2 class="font-serif text-2xl md:text-3xl font-bold mb-4 uppercase tracking-tight">Conteúdo com Direção</h2>
+            <div class="accent-line h-1 mb-6 mx-auto md:mx-0"></div>
+            <div class="bg-gray-50 p-4 rounded-lg text-sm md:text-base grid grid-cols-2 gap-4 text-left">
+              <span><strong>40%</strong> Educativo: gera clareza e percepção</span>
+              <span><strong>30%</strong> Opinião: constroi visão. </span>
+              <span><strong>20%</strong> Prova Social: entrega de bastidores, resultados, processos.</span>
+              <span><strong>10%</strong> Conversão: cria a ponte CTA, direção</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="section-card p-8 md:p-10 rounded-xl shadow-sm">
+        <div class="flex flex-col md:flex-row items-center md:items-start gap-6 md:gap-10">
+          <div class="section-number flex-shrink-0 w-14 h-14 md:w-16 md:h-16 rounded-full flex items-center justify-center text-xl md:text-2xl font-bold">06</div>
+          <div class="flex-1 text-center md:text-left">
+            <h2 class="font-serif text-2xl md:text-3xl font-bold mb-4 uppercase tracking-tight">Estética como Suporte</h2>
+            <div class="accent-line h-1 mb-6 mx-auto md:mx-0"></div>
+            <p class="text-lg">Design bonito sem estratégia não sustenta marca. Antes de mudar cores e fontes, alinhe sua mensagem principal , reflita sobre o seu posicionamento, seja coerente com o seu nível de entrega, facilite o reconhecimento.</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="section-card p-8 md:p-10 rounded-xl shadow-sm">
+        <div class="flex flex-col md:flex-row items-center md:items-start gap-6 md:gap-10">
+          <div class="section-number flex-shrink-0 w-14 h-14 md:w-16 md:h-16 rounded-full flex items-center justify-center text-xl md:text-2xl font-bold">07</div>
+          <div class="flex-1 text-center md:text-left">
+            <h2 class="font-serif text-2xl md:text-3xl font-bold mb-4 uppercase tracking-tight">Autoridade não se improvisa</h2>
+            <div class="accent-line h-1 mb-6 mx-auto md:mx-0"></div>
+            <p class="text-lg">Quem tem clareza atrai menos curiosos e mais decisores. Autoridade é repetição e constância em um discurso sólido.</p>
+           <p class="text-lg">Analise:</p>
+              <li>Você sustenta um discurso?</li>
+              <li>Você repete conceitos?</li>
+              <li>Você não muda de direção a cada tendência?</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="section-card p-8 md:p-10 rounded-xl shadow-sm">
+        <div class="flex flex-col md:flex-row items-center md:items-start gap-6 md:gap-10">
+          <div class="section-number flex-shrink-0 w-14 h-14 md:w-16 md:h-16 rounded-full flex items-center justify-center text-xl md:text-2xl font-bold">08</div>
+          <div class="flex-1 text-center md:text-left">
+            <h2 class="font-serif text-2xl md:text-3xl font-bold mb-4 uppercase tracking-tight">Do Hobby ao Negócio</h2>
+            <div class="accent-line h-1 mb-6 mx-auto md:mx-0"></div>
+            <p class="text-lg">A diferença entre resultados instáveis e um negócio lucrativo no digital não é o talento, é a <strong class="italic">decisão</strong> de ser intencional. Se o conteúdo é solto e o posicionamento é frágil, os resultados são instáveis.</p>
+            <p class="text-lg">O jogo vira quando; existe estratégia e direção.</p>  
+        </div>
+        </div>
+      </article>
+
+    </main>
+
+    <section class="w-full py-20 px-6 bg-white border-t border-gray-100">
+      <div class="max-w-3xl mx-auto text-center">
+        <h2 class="font-serif text-3xl md:text-5xl font-bold mb-6">Um perfil forte não nasce do acaso, nasce da dedicação, trabalho e constância.</h2>
+        <p class="text-xl font-light mb-10 leading-relaxed">
+          Se este guia fez sentido, mas estruturar tudo sozinho ainda parece difícil, não se preocupe. O próximo nível exige método.
+        </p>
+        <a href="https://wa.me/5575982224114?text=Olá%20Carilane!%20Li%20o%20seu%20Guia%20de%20Alavancagem%20Digital%20e%20gostaria%20de%20saber%20mais%20sobre%20como%20estruturar%20minha%20presença%20digital." 
+       target="_blank" 
+       class="inline-block bg-[#2d2d2d] text-white px-8 py-5 rounded-full text-lg font-medium hover:bg-black transition-all hover:scale-105 active:scale-95 shadow-lg">
+      👉 Me chama no WhatsApp e vamos conversar
+    </a>
+      </div>
+    </section>
+
+    <footer class="w-full py-10 px-4 text-center text-xs md:text-sm opacity-50 uppercase tracking-widest">
+      <p>© 2026 Guia de Alavancagem Digital - Carilane Lima</p>
+    </footer>
+  </div>
+
+</body>
+</html>
